@@ -42,7 +42,7 @@ app = Flask(__name__)
 # Налаштування безпеки та конфігурації
 Talisman(app, content_security_policy=None, force_https=True)
 
-app.config["SECRET_KEY"] = "dev-secure-key-2026"
+app.config["SECRET_KEY"] = secrets_config.SECRET_KEY
 app.config["SQLALCHEMY_DATABASE_URI"] = "sqlite:///database.db"
 app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
 
